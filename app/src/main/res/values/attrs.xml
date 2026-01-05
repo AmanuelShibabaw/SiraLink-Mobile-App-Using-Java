@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Custom theme attributes for dynamic theming -->
+    <attr name="chip_background" format="reference|color" />
+    <attr name="chip_text" format="reference|color" />
+    <attr name="featured" format="reference|color" />
+    <attr name="text_primary" format="reference|color" />
+</resources>

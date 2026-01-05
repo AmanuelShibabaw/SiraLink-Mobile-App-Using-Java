@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="32dp"
+    android:background="#FFFFFF">
+
+    <TextView
+        android:id="@+id/tvTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/choose_payment_plan"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:textColor="#078930"
+        android:gravity="center"
+        android:layout_marginBottom="32dp" />
+
+    <RadioGroup
+        android:id="@+id/rgPlans"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="20dp"
+            app:cardCornerRadius="20dp"
+            app:cardElevation="6dp"
+            app:strokeWidth="2dp"
+            app:strokeColor="#078930">
+
+            <RadioButton
+                android:id="@+id/rbFree"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/free_plan"
+                android:textSize="18sp"
+                android:textColor="#212121"
+                android:padding="24dp"
+                android:buttonTint="#078930"
+                android:background="?attr/selectableItemBackground" />
+
+        </com.google.android.material.card.MaterialCardView>
+
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="20dp"
+            app:cardCornerRadius="20dp"
+            app:cardElevation="8dp"
+            app:strokeWidth="3dp"
+            app:strokeColor="#DA1212">
+
+            <RadioButton
+                android:id="@+id/rbPro"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/pro_plan"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:textColor="#DA1212"
+                android:padding="24dp"
+                android:buttonTint="#DA1212"
+                android:background="?attr/selectableItemBackground" />
+
+        </com.google.android.material.card.MaterialCardView>
+
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="32dp"
+            app:cardCornerRadius="20dp"
+            app:cardElevation="6dp"
+            app:strokeWidth="2dp"
+            app:strokeColor="#FCBD00">
+
+            <RadioButton
+                android:id="@+id/rbEnterprise"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/enterprise_plan"
+                android:textSize="18sp"
+                android:textColor="#FCBD00"
+                android:padding="24dp"
+                android:buttonTint="#FCBD00"
+                android:background="?attr/selectableItemBackground" />
+
+        </com.google.android.material.card.MaterialCardView>
+
+    </RadioGroup>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnCancel"
+            style="@style/Widget.Material3.Button.OutlinedButton"
+            android:layout_width="0dp"
+            android:layout_height="56dp"
+            android:layout_weight="1"
+            android:text="@string/cancel"
+            android:textSize="16sp"
+            app:strokeColor="#666666"
+            android:textColor="#666666" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnProceed"
+            style="@style/Widget.Material3.Button.ElevatedButton"
+            android:layout_width="0dp"
+            android:layout_height="56dp"
+            android:layout_weight="1"
+            android:layout_marginStart="16dp"
+            android:text="@string/proceed"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="@android:color/white"
+            android:backgroundTint="#078930"
+            app:cornerRadius="20dp" />
+
+    </LinearLayout>
+
+</LinearLayout>

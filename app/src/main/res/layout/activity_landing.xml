@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF">
+
+    <!-- Toolbar with Green Background -->
+    <com.google.android.material.appbar.AppBarLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#078930">
+
+        <androidx.appcompat.widget.Toolbar
+            android:id="@+id/toolbar"
+            android:layout_width="match_parent"
+            android:layout_height="?attr/actionBarSize"
+            app:title="@string/app_name"
+            app:titleTextColor="@android:color/white" />
+
+    </com.google.android.material.appbar.AppBarLayout>
+
+
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:background="#FFFFFF"
+    android:padding="32dp">
+
+    <!-- Logo with animation -->
+    <ImageView
+        android:id="@+id/ivLogo"
+        android:layout_width="160dp"
+        android:layout_height="160dp"
+        android:src="@drawable/ic_launcher_foreground"
+        android:contentDescription="@string/app_name"
+        android:layout_marginBottom="48dp"
+        android:alpha="0"
+        android:translationY="50dp" />
+
+    <!-- Amharic Title -->
+    <TextView
+        android:id="@+id/tvTitleAm"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="ሥራሊንክ"
+        android:textSize="48sp"
+        android:textStyle="bold"
+        android:textColor="#078930"
+        android:fontFamily="sans-serif-black"
+        android:layout_marginBottom="8dp"
+        android:alpha="0"
+        android:translationY="50dp" />
+
+    <!-- English Title -->
+    <TextView
+        android:id="@+id/tvTitleEn"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="SiraLink"
+        android:textSize="36sp"
+        android:textStyle="bold"
+        android:textColor="#FCBD00"
+        android:layout_marginBottom="16dp"
+        android:alpha="0"
+        android:translationY="50dp" />
+
+    <!-- Tagline -->
+    <TextView
+        android:id="@+id/tvTagline"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Find Your Dream Job in Ethiopia"
+        android:textSize="20sp"
+        android:textColor="#212121"
+        android:textAlignment="center"
+        android:maxWidth="320dp"
+        android:layout_marginBottom="64dp"
+        android:alpha="0"
+        android:translationY="50dp" />
+
+    <!-- Get Started Button - Scale animation -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnGetStarted"
+        style="@style/Widget.Material3.Button.ElevatedButton"
+        android:layout_width="match_parent"
+        android:layout_height="68dp"
+        android:text="Get Started"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:textColor="@android:color/white"
+        android:backgroundTint="#078930"
+        app:cornerRadius="24dp"
+        app:icon="@drawable/ic_arrow_forward"
+        app:iconTint="@android:color/white"
+        app:iconGravity="textEnd"
+        app:iconPadding="16dp"
+        android:scaleX="0.8"
+        android:scaleY="0.8"
+        android:alpha="0" />
+
+</LinearLayout>
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

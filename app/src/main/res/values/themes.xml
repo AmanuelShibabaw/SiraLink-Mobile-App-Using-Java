@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Modern Material 3 Theme with Ethiopian Colors -->
+    <style name="Theme.SiraLink" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Primary colors - Ethiopian Green -->
+        <item name="colorPrimary">#078930</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorPrimaryContainer">#C2E8C1</item>
+        <item name="colorOnPrimaryContainer">#001E00</item>
+
+        <!-- Secondary colors - Ethiopian Yellow -->
+        <item name="colorSecondary">#FCBD00</item>
+        <item name="colorOnSecondary">#000000</item>
+        <item name="colorSecondaryContainer">#FFE485</item>
+        <item name="colorOnSecondaryContainer">#3F2E00</item>
+
+        <!-- Tertiary (Red) -->
+        <item name="colorTertiary">#DA1212</item>
+        <item name="colorOnTertiary">#FFFFFF</item>
+
+        <!-- Background & Surface -->
+        <item name="android:colorBackground">#F5F5F5</item>
+        <item name="colorSurface">#FFFFFF</item>
+        <item name="colorOnBackground">#000000</item>
+        <item name="colorOnSurface">#000000</item>
+
+        <!-- Custom attributes for dynamic theming -->
+        <item name="chip_background">#C2E8C1</item>
+        <item name="chip_text">#001E00</item>
+        <item name="featured">#DA1212</item>
+        <item name="text_primary">#212121</item>
+    </style>
+
+    <!-- Optional: Dark mode with muted Ethiopian colors -->
+    <style name="Theme.SiraLink.Dark" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">#078930</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorPrimaryContainer">#005F00</item>
+        <item name="android:colorBackground">#121212</item>
+        <item name="colorSurface">#1E1E1E</item>
+    </style>
+
+</resources>
